@@ -1,0 +1,3 @@
+[build]
+  command = "composer install --no-dev --optimize-autoloader && npx vite build && php please ssg:generate"
+  publish = "storage/app/static"
